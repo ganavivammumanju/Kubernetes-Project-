@@ -1,0 +1,44 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bankapp-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: bankapp-web
+  template:
+    metadata:
+      labels:
+        app: bankapp-web
+    spec:
+      imagePullSecrets:
+      - name: dockerhub-secret  # Use a docker-registry secret here
+      containers:
+      - name: bankapp-web-container
+        image: ajayjovial/zomatoapp:appimage
+        ports:
+        - containerPort: 80
+        envFrom:
+        - configMapRef:
+            name: bankapp-config
+        resources:
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+          limits:
+            cpu: "500m"
+            memory: "256Mi"
+        livenessProbe:
+          httpGet:
+            path: /
+            port: 80
+          initialDelaySeconds: 10
+          periodSeconds: 5
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 80
+          initialDelaySeconds: 10
+          periodSeconds: 5
