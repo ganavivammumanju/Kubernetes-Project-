@@ -46,5 +46,3 @@ bloodbank/
     ├── resourcequota.yaml      # Namespace CPU, memory, and pod limits
     ├── secrets.yml             # Base64-encoded DB credentials (use placeholders in public repos)
     └── statefulset.yaml        # MySQL StatefulSet with 1Gi EBS PersistentVolumeClaim
-
-has context menu
