@@ -49,18 +49,6 @@ bloodbank/
 
 
 
-OUTPUT OF THE PROJECT 
-
-<img width="1907" height="920" alt="image" src="https://github.com/user-attachments/assets/0ce441b1-eff7-43ad-b7bb-984cc3d62b7c" />
-
-
-
-<img width="1555" height="573" alt="image" src="https://github.com/user-attachments/assets/1fbc0974-86c3-4bd0-bcef-dd51063e8642" />
-
-
-
-<img width="1888" height="990" alt="image" src="https://github.com/user-attachments/assets/39d6d723-d45d-46e2-ac44-3f219c0fa05b" />
-
 
 
 <img width="900" height="528" alt="image" src="https://github.com/user-attachments/assets/a4fb7349-b579-47e4-9529-ba3424dd13d9" />
